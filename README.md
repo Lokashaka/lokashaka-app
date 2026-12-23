@@ -27,15 +27,15 @@ One command adds the signed Lokashaka repository and installs the app:
 curl -fsSL https://apt.lokashaka.id/install.sh | sudo sh
 ```
 
-Updates then arrive with your normal system updates (`sudo apt update && sudo apt upgrade`). The repository is signed with the key `2CCE 3A38 97DD AAC6 E885 1C91 C06E A57C F098 B5B4`; manual setup steps are at [apt.lokashaka.id](https://apt.lokashaka.id). Uninstall with `sudo apt remove lokashaka`.
+Updates then arrive with your normal system updates (`sudo apt update && sudo apt upgrade`). The repository is signed with the key `364B DE86 4CE5 80A6 CE20 E3CE A31B 8560 20A3 51C7`; manual setup steps are at [apt.lokashaka.id](https://apt.lokashaka.id). Uninstall with `sudo apt remove lokashaka`.
 
 ### Ubuntu / Debian (single .deb file)
 
 Without the repository you can install the package directly, but you will not get automatic updates:
 
 ```sh
-wget https://github.com/Lokashaka/lokashaka-app/releases/latest/download/lokashaka_1.0.11_amd64.deb
-sudo apt install ./lokashaka_1.0.11_amd64.deb
+wget https://github.com/Lokashaka/lokashaka-app/releases/latest/download/lokashaka_1.0.12_amd64.deb
+sudo apt install ./lokashaka_1.0.12_amd64.deb
 ```
 
 Use `apt` (not `dpkg -i`) so the required system libraries are installed too. Lokashaka then appears in your app menu, or run `lokashaka` in a terminal. Uninstall with `sudo apt remove lokashaka`.
@@ -43,9 +43,9 @@ Use `apt` (not `dpkg -i`) so the required system libraries are installed too. Lo
 ### Arch, Fedora and other distros (AppImage)
 
 ```sh
-wget https://github.com/Lokashaka/lokashaka-app/releases/latest/download/Lokashaka-1.0.11-x86_64.AppImage
-chmod +x Lokashaka-1.0.11-x86_64.AppImage
-./Lokashaka-1.0.11-x86_64.AppImage
+wget https://github.com/Lokashaka/lokashaka-app/releases/latest/download/Lokashaka-1.0.12-x86_64.AppImage
+chmod +x Lokashaka-1.0.12-x86_64.AppImage
+./Lokashaka-1.0.12-x86_64.AppImage
 ```
 
 If it says FUSE is missing, install it (`sudo pacman -S fuse2` on Arch, `sudo apt install libfuse2t64` on Ubuntu 24.04+) or use the tar.gz below.
@@ -53,7 +53,7 @@ If it says FUSE is missing, install it (`sudo pacman -S fuse2` on Arch, `sudo ap
 ### Without FUSE (tar.gz)
 
 ```sh
-tar xzf Lokashaka-1.0.11-linux-x86_64.tar.gz
+tar xzf Lokashaka-1.0.12-linux-x86_64.tar.gz
 ./Lokashaka/lokashaka
 ```
 
@@ -71,7 +71,7 @@ The installer is not code-signed yet, so Windows may show "Windows protected you
 Compare the file's SHA-256 with `SHA256SUMS.txt` from the same release:
 
 ```
-certutil -hashfile LokashakaSetup-1.0.11.exe SHA256    # Windows
+certutil -hashfile LokashakaSetup-1.0.12.exe SHA256    # Windows
 sha256sum -c SHA256SUMS.txt --ignore-missing          # Linux
 ```
 
